@@ -1,0 +1,31 @@
+1. Event CRUD
+       ↓
+2. DTOs
+       ↓
+3. Validation
+       ↓
+4. Global Exception Handling
+       ↓
+5. Category relationship
+       ↓
+6. User entity
+       ↓
+7. Booking entity
+       ↓
+8. Booking business logic
+       ↓
+9. Spring Security
+       ↓
+10. Roles & authorization
+       ↓
+11. Filtering / Specifications
+       ↓
+12. Pagination & Sorting
+       ↓
+13. Transactions
+       ↓
+14. Email
+       ↓
+15. Admin dashboard
+       ↓
+16. Frontend
